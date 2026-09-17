@@ -1,0 +1,66 @@
+{
+  "_comment": "【サンプル】実ファイルは clinics.json（gitignore対象）。code は MOVACAL API の認証情報に相当するため、リポジトリには置かず Cloud Run の環境変数 CLINICS_JSON で管理します。",
+  "clinics": [
+    {
+      "id": "20221",
+      "name": "日吉",
+      "code": "XXXXXXXXXXXX",
+      "memo_user_id": "00000"
+    },
+    {
+      "id": "20220",
+      "name": "武蔵小杉",
+      "code": "XXXXXXXXXXXX"
+    },
+    {
+      "id": "20014",
+      "name": "登米",
+      "code": "XXXXXXXXXXXX"
+    },
+    {
+      "id": "21489",
+      "name": "白石",
+      "code": "XXXXXXXXXXXX"
+    },
+    {
+      "id": "21345",
+      "name": "仙台北",
+      "code": "XXXXXXXXXXXX"
+    },
+    {
+      "id": "21406",
+      "name": "高知",
+      "code": "XXXXXXXXXXXX"
+    },
+    {
+      "id": "20891",
+      "name": "一関",
+      "code": "XXXXXXXXXXXX"
+    },
+    {
+      "id": "20910",
+      "name": "あゆみ仙台",
+      "code": "XXXXXXXXXXXX"
+    },
+    {
+      "id": "20275",
+      "name": "大崎",
+      "code": "XXXXXXXXXXXX"
+    },
+    {
+      "id": "20784",
+      "name": "栗原",
+      "code": "XXXXXXXXXXXX"
+    },
+    {
+      "id": "21178",
+      "name": "名取",
+      "code": "XXXXXXXXXXXX"
+    },
+    {
+      "id": "21969",
+      "name": "郡山",
+      "code": "XXXXXXXXXXXX"
+    }
+  ]
+}
